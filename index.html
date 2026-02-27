@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Søkemotor.com — Alt om søkemotorer, fra Google til AI-søk</title>
+<meta name="description" content="Norges mest komplette kunnskapsbase om søkemotorer. Google, Bing, Perplexity, ChatGPT Search, DuckDuckGo, AI-søk og søkemotorenes historie. Forstå hvordan søk fungerer.">
+<meta name="keywords" content="søkemotor, søkemotorer, Google, Bing, Perplexity, ChatGPT Search, AI søkemotor, DuckDuckGo, søkemotoroptimalisering, hvordan søk fungerer">
+<meta property="og:title" content="Søkemotor.com — Alt om søkemotorer">
+<meta property="og:description" content="Norges mest komplette kunnskapsbase om søkemotorer. Fra Google til AI-søk.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://sokemotor.com">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230ea5e9'/%3E%3Ccircle cx='14' cy='14' r='7' fill='none' stroke='%23fff' stroke-width='2.5'/%3E%3Cline x1='19' y1='19' x2='25' y2='25' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+<style>
+:root{--font-display:'Fraunces',Georgia,serif;--font-body:'DM Sans',-apple-system,sans-serif;--accent:#0ea5e9;--accent2:#38bdf8;--bg:#060a12;--bg2:#0a1122;--text:#e2e8f0}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:var(--font-body);color:var(--text);background:var(--bg);overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:all .4s}
+.nav.scrolled{background:rgba(6,10,18,.92);backdrop-filter:blur(24px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.04)}
+.nav-inner{max-width:1260px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 clamp(20px,4vw,48px)}
+.nav-logo{background:none;border:none;cursor:pointer;display:flex;align-items:center;gap:10px;color:var(--text)}
+.nav-logo span{font-size:17px;font-weight:700;font-family:var(--font-display);letter-spacing:-.02em}
+.nav-logo small{font-weight:400;color:rgba(255,255,255,.3);font-size:13px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-item{position:relative}
+.nav-btn{background:none;border:none;color:rgba(255,255,255,.5);font-size:13.5px;font-weight:500;padding:8px 14px;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:4px;transition:color .2s}
+.nav-btn:hover,.nav-btn.active{color:var(--accent2)}
+.nav-dropdown{position:absolute;top:100%;left:0;min-width:230px;background:rgba(10,17,34,.97);border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:8px 0;backdrop-filter:blur(20px);box-shadow:0 16px 48px rgba(0,0,0,.5);display:none}
+.nav-item:hover .nav-dropdown{display:block}
+.nav-drop-btn{display:flex;align-items:center;gap:10px;width:100%;padding:10px 18px;background:none;border:none;color:rgba(255,255,255,.55);font-size:13.5px;cursor:pointer;font-family:inherit;text-align:left;transition:all .15s}
+.nav-drop-btn:hover{background:rgba(14,165,233,.06);color:var(--text)}
+.nav-drop-btn.active{background:rgba(14,165,233,.08);color:var(--accent2)}
+.btn-accent{padding:9px 22px;background:var(--accent);color:#fff;border:none;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;letter-spacing:.02em;transition:all .2s;border-radius:4px}
+.btn-accent:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;background:var(--accent);color:#fff;border:none;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;border-radius:4px;transition:all .25s}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 8px 32px rgba(14,165,233,.25)}
+.btn-outline{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.12);font-size:14px;font-weight:500;cursor:pointer;font-family:inherit;border-radius:4px;transition:all .25s}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent2)}
+
+.section{padding:100px clamp(20px,4vw,48px)}
+.container{max-width:1260px;margin:0 auto}
+.container-sm{max-width:820px;margin:0 auto}
+.label{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
+.heading{font-family:var(--font-display);font-weight:300;line-height:1.15;letter-spacing:-.025em}
+.heading em{font-style:italic;font-weight:600}
+
+.card{width:100%;padding:36px 28px;background:rgba(255,255,255,.015);border:1px solid rgba(255,255,255,.04);cursor:pointer;text-align:left;font-family:inherit;color:var(--text);transition:all .35s;position:relative;overflow:hidden;border-radius:6px}
+.card:hover{border-color:rgba(14,165,233,.3);background:rgba(14,165,233,.02);transform:translateY(-3px)}
+.stat-card{background:rgba(255,255,255,.015);border:1px solid rgba(255,255,255,.04);padding:32px;position:relative;overflow:hidden;transition:all .3s;border-radius:6px}
+.stat-card:hover{border-color:rgba(14,165,233,.25);transform:translateY(-2px)}
+.stat-bar{position:absolute;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--accent) var(--w),transparent);border-radius:2px 2px 0 0}
+
+.content-section{margin-bottom:56px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.04)}
+.content-section:last-child{border-bottom:none}
+.content-section h2{font-family:var(--font-display);font-size:clamp(1.3rem,2.5vw,1.7rem);font-weight:500;letter-spacing:-.015em}
+.content-section p{font-size:15.5px;line-height:1.85;color:rgba(255,255,255,.5);margin-bottom:16px}
+
+.toc{padding:24px 28px;background:rgba(14,165,233,.03);border:1px solid rgba(14,165,233,.08);border-radius:8px;margin-bottom:48px}
+
+.footer{border-top:1px solid rgba(255,255,255,.04);padding:56px clamp(20px,4vw,48px) 36px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px;margin-bottom:48px}
+.footer-heading{font-size:11px;font-weight:600;color:rgba(255,255,255,.2);letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+.footer-link{display:block;background:none;border:none;font-size:13.5px;color:rgba(255,255,255,.4);cursor:pointer;font-family:inherit;padding:3px 0;transition:color .2s;text-align:left}
+.footer-link:hover{color:var(--accent2)}
+
+@media(max-width:900px){
+  .nav-links{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid,.aeo-grid{grid-template-columns:1fr!important}
+  .cards-grid,.stats-grid{grid-template-columns:1fr!important}
+}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,.1);border-radius:3px}
+</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Søkemotor.com","url":"https://sokemotor.com","description":"Norges mest komplette kunnskapsbase om søkemotorer","publisher":{"@type":"Organization","name":"Seobyrå.com","parentOrganization":{"@type":"Organization","name":"IT-FIRMA"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Hva er en søkemotor?","acceptedAnswer":{"@type":"Answer","text":"En søkemotor er et digitalt verktøy som indekserer innhold på nettet og returnerer relevante resultater basert på brukerens søk. Google er verdens mest brukte søkemotor med over 90 % markedsandel globalt."}},
+{"@type":"Question","name":"Hvilke søkemotorer finnes?","acceptedAnswer":{"@type":"Answer","text":"De viktigste søkemotorene er Google (90%+ markedsandel), Bing (Microsoft), DuckDuckGo (personvern), Perplexity (AI-søk), ChatGPT Search (OpenAI), Brave Search, og Ecosia (miljøvennlig)."}},
+{"@type":"Question","name":"Hva er en AI-søkemotor?","acceptedAnswer":{"@type":"Answer","text":"En AI-søkemotor bruker store språkmodeller (LLM) til å generere direkte svar på spørsmål i stedet for å bare returnere en liste med lenker. Eksempler er Perplexity, ChatGPT Search og Google AI Overviews."}}
+]}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script>
+const e=React.createElement,{useState,useEffect,useRef,useCallback,createContext,useContext}=React;
+
+const Ic={
+  Search:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round"},e("circle",{cx:10.5,cy:10.5,r:7}),e("path",{d:"M21 21l-5.2-5.2"})),
+  Globe:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("circle",{cx:12,cy:12,r:10}),e("ellipse",{cx:12,cy:12,rx:4,ry:10}),e("path",{d:"M2 12h20"})),
+  Robot:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("rect",{x:4,y:8,width:16,height:12,rx:2}),e("path",{d:"M12 2v6"}),e("circle",{cx:9,cy:13,r:1}),e("circle",{cx:15,cy:13,r:1}),e("path",{d:"M9 17h6"}),e("circle",{cx:12,cy:2,r:1})),
+  Shield:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M12 2l8 4v6c0 5.5-3.8 10.7-8 12-4.2-1.3-8-6.5-8-12V6l8-4z"})),
+  Clock:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round"},e("circle",{cx:12,cy:12,r:10}),e("path",{d:"M12 6v6l4 2"})),
+  Cpu:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("rect",{x:4,y:4,width:16,height:16,rx:2}),e("rect",{x:9,y:9,width:6,height:6}),e("path",{d:"M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"})),
+  Layers:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M12 2L2 7l10 5 10-5-10-5z"}),e("path",{d:"M2 17l10 5 10-5"}),e("path",{d:"M2 12l10 5 10-5"})),
+  Eye:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("path",{d:"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"}),e("circle",{cx:12,cy:12,r:3})),
+  Leaf:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75"})),
+  Arrow:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M5 12h14"}),e("path",{d:"M12 5l7 7-7 7"})),
+  ChevDown:({s=14,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"2",strokeLinecap:"round"},e("path",{d:"M6 9l6 6 6-6"})),
+  Chart:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round"},e("path",{d:"M3 3v18h18"}),e("path",{d:"M7 16l4-8 4 4 5-9"})),
+  Network:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5"},e("circle",{cx:12,cy:5,r:3}),e("circle",{cx:5,cy:19,r:3}),e("circle",{cx:19,cy:19,r:3}),e("path",{d:"M12 8v3M9.5 13.5L6.5 16.5M14.5 13.5l3 3"})),
+  Book:({s=24,c="currentColor"})=>e("svg",{width:s,height:s,viewBox:"0 0 24 24",fill:"none",stroke:c,strokeWidth:"1.5",strokeLinecap:"round",strokeLinejoin:"round"},e("path",{d:"M4 19.5A2.5 2.5 0 0 1 6.5 17H20"}),e("path",{d:"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"})),
+};
+
+function Reveal({children,delay=0,style={}}){const[v,setV]=useState(false),ref=useRef(null);useEffect(()=>{const o=new IntersectionObserver(([en])=>{if(en.isIntersecting){setV(true);o.disconnect()}},{threshold:.1});if(ref.current)o.observe(ref.current);return()=>o.disconnect()},[]);return e("div",{ref,style:{...style,opacity:v?1:0,transform:v?"translateY(0)":"translateY(36px)",transition:`opacity .7s cubic-bezier(.16,1,.3,1) ${delay}s, transform .7s cubic-bezier(.16,1,.3,1) ${delay}s`}},children)}
+
+const Ctx=createContext({page:"hjem",go:()=>{}});
+
+const P={
+"google":{title:"Google",sub:"Verdens dominerende søkemotor",icon:"Globe",hero:"Google prosesserer over 8,5 milliarder søk per dag og har over 93 % markedsandel i Norge. Siden lanseringen i 1998 har Google fundamentalt endret hvordan mennesker finner informasjon.",secs:[
+{t:"Googles historie",c:"Google ble grunnlagt av Larry Page og Sergey Brin ved Stanford University i 1998. Deres gjennombrudd var PageRank-algoritmen som rangerte nettsider basert på antall og kvalitet på innkommende lenker — en revolusjonerende tilnærming som ga dramatisk bedre søkeresultater enn konkurrentene.\n\nFra en enkel søkemotor har Google vokst til et av verdens mest verdifulle selskaper (Alphabet) med tjenester som Google Maps, YouTube, Gmail, Android, Google Cloud og mye mer."},
+{t:"Googles algoritme",c:"Googles rangeringsalgoritme bruker hundrevis av faktorer for å bestemme rekkefølgen på søkeresultatene. De viktigste er:\n\nInnholdskvalitet og relevans: Hvor godt innholdet svarer på brukerens søk.\nLenker (PageRank): Antall og kvalitet på lenker fra andre nettsteder.\nBrukeropplevelse: Core Web Vitals, mobilvennlighet, HTTPS.\nE-E-A-T: Experience, Expertise, Authoritativeness, Trustworthiness.\n\nAlgoritmen oppdateres kontinuerlig med core updates 3-4 ganger per år, i tillegg til mindre justeringer daglig."},
+{t:"Google AI Overviews",c:"Lansert i 2024, AI Overviews er Googles AI-genererte svarblokk som vises over tradisjonelle søkeresultater for mange informasjonelle søk. Drevet av Gemini-modellen, trekker den fra flere kilder og presenterer et sammenfattet svar med kildehenvisninger.\n\nDette representerer det største skiftet i Google-søk siden 1998 — fra ti blå lenker til AI-genererte svar. For nettsideeiere betyr det at tradisjonell rangering ikke lenger garanterer synlighet."},
+{t:"Google i Norge",c:"Google har over 93 % markedsandel i Norge, noe som gjør det til den klart dominerende søkemotoren. Nordmenn søker primært på norsk (bokmål), men en betydelig andel søk gjøres også på engelsk. Google.no ble lansert i 2003.\n\nFor norske bedrifter er Google-synlighet nesten synonymt med digital synlighet. Google Business Profile er spesielt viktig for lokale bedrifter."},
+{t:"Google-monopolet",c:"I 2024 ble Google dømt for å ha misbrukt sin monopolstilling i det amerikanske søkemarkedet. Dommen kan få konsekvenser for Googles forretningsmodell, inkludert milliardavtalene med Apple og andre for å være standardsøkemotor.\n\nTilsvarende regulatorisk press finnes i Europa gjennom Digital Markets Act (DMA). Dette kan på sikt åpne markedet for konkurrenter og endre dynamikken i søkemotorlandskapet."}
+]},
+
+"bing":{title:"Bing og Microsoft Copilot",sub:"Microsofts AI-drevne søkemotor",icon:"Cpu",hero:"Bing er verdens nest mest brukte søkemotor og har gjennomgått en transformasjon med integrasjonen av OpenAIs teknologi. Microsoft Copilot, bygget på GPT-4, er nå integrert direkte i søkeopplevelsen.",secs:[
+{t:"Bings historie og posisjon",c:"Bing ble lansert av Microsoft i 2009 og erstattet tidligere søketjenester som MSN Search og Live Search. Med ca. 3-4 % global markedsandel er den langt bak Google, men Bings strategiske betydning har økt dramatisk med AI-integrasjon.\n\nBing er forhåndsinstallert som standard søkemotor i Edge-nettleseren og på mange Windows- og Android-enheter. Dette gir Bing et publikum som mange annonsører og SEO-profesjonelle overser."},
+{t:"Microsoft Copilot",c:"I 2023 integrerte Microsoft ChatGPT-lignende AI direkte i Bing gjennom Copilot. Dette var det første store forsøket på å kombinere tradisjonell nettsøking med generative AI-svar.\n\nCopilot kan føre samtaler, oppsummere nettsider, generere tekst og kode, og svare på komplekse spørsmål med kildehenvisninger. Det er integrert i hele Microsoft-økosystemet: Edge, Windows, Office 365 og Teams."},
+{t:"Bing Webmaster Tools",c:"Bing Webmaster Tools er et gratisverktøy for nettsideeiere som gir innsikt i hvordan Bing ser og indekserer nettstedet ditt. Det tilbyr noen funksjoner som Google Search Console ikke har, inkludert SEO-rapporter og backlink-data.\n\nFor AEO er Bing-optimalisering ekstra viktig fordi ChatGPT Search bruker Bing-indeksen for sine nettresultater."},
+{t:"Bing vs. Google",c:"Bing og Google bruker forskjellige algoritmer, noe som betyr at rangeringene kan variere. Bing legger tradisjonelt mer vekt på eksakte søkeordtreff, sosiale signaler, og multimediaeinnhold. Google er sterkere på semantisk forståelse og kontekstuell relevans.\n\nFor de fleste norske bedrifter er det lurt å optimalisere primært for Google, men verifisere at nettstedet også fungerer godt i Bing."}
+]},
+
+"perplexity":{title:"Perplexity",sub:"AI-søkemotoren med kilder",icon:"Robot",hero:"Perplexity er en AI-native søkemotor som kombinerer sanntids nettsøk med AI-genererte svar og alltid oppgir kilder med inline-siteringer. Verdsatt til over 9 milliarder dollar, vokser Perplexity raskt som alternativ til tradisjonelt søk.",secs:[
+{t:"Hvordan Perplexity fungerer",c:"Perplexity søker på nettet i sanntid, leser og analyserer kildene, og genererer et sammenfattet svar med nummererte inline-siteringer. Brukeren kan deretter stille oppfølgingsspørsmål i en samtalebasert flyt.\n\nDette skiller seg fundamentalt fra Google: i stedet for å få en liste med lenker du må klikke deg gjennom, får du svaret direkte med mulighet til å verifisere via kildene."},
+{t:"Perplexity Pro",c:"Gratisversjonen bruker en enklere modell, mens Perplexity Pro (ca. 200 kr/mnd) gir tilgang til GPT-4, Claude og egne modeller for dypere analyse. Pro inkluderer også mulighet til å laste opp filer, analysere bilder, og få mer detaljerte svar.\n\nFor profesjonelle brukere som forskere, journalister og analytikere er Perplexity Pro blitt et foretrukket verktøy."},
+{t:"Synlighet i Perplexity",c:"For å bli sitert av Perplexity må innholdet ditt: rangere godt i tradisjonelle søkemotorer (Perplexity finner deg via nettsøk), inneholde klare fakta og konkrete tall, komme fra et autoritativt domene, og være oppdatert.\n\nPerplexity er transparent om kilder — du kan se nøyaktig når og hvordan innholdet ditt siteres, noe som gjør det til en verdifull plattform for AEO-arbeid."}
+]},
+
+"chatgpt-search":{title:"ChatGPT Search",sub:"OpenAIs søkeopplevelse",icon:"Robot",hero:"Med over 200 millioner ukentlige brukere har ChatGPT blitt en av verdens mest brukte plattformer for informasjonssøk. ChatGPT Search integrerer nettsøk direkte i samtaleopplevelsen.",secs:[
+{t:"Fra chatbot til søkemotor",c:"ChatGPT startet som en ren AI-chatbot, men har utviklet seg til en fullverdig søkeplattform. Med browsing-funksjonen aktivert kan ChatGPT søke på nettet i sanntid, lese nettsider, og gi oppdaterte svar med kildehenvisninger.\n\nFor mange brukere har ChatGPT erstattet Google for research-tunge søk der de trenger syntetiserte svar fra flere kilder, ikke bare en liste med lenker."},
+{t:"Teknologi bak ChatGPT Search",c:"ChatGPT Search bruker Bing-indeksen for nettresultater, noe som betyr at optimalisering for Bing indirekte øker synligheten i ChatGPT. GPT-4o-modellen analyserer og syntetiserer informasjon fra flere kilder til sammenhengende svar.\n\nSøkeresultatene presenteres med siteringer som lenker til kildene, men formatet er samtalebasert — brukeren kan stille oppfølgingsspørsmål for å gå dypere inn i emnet."},
+{t:"Optimalisering for ChatGPT",c:"For å bli sitert av ChatGPT: publiser innhold som er den definitive kilden innen ditt emne. Bruk klare definisjoner og strukturert format. Bygg domeneautoritet gjennom kvalitetslenker og ekspertinnhold.\n\nLangsiktig: sørg for at din merkevare og ditt innhold konsekvent assosieres med ditt fagfelt på tvers av nettet — dette påvirker hva ChatGPT «vet» og anbefaler."}
+]},
+
+"ai-sokemotorer":{title:"AI-søkemotorer",sub:"Den nye æraen av søk",icon:"Robot",hero:"AI-søkemotorer representerer det største paradigmeskiftet innen informasjonsgjenfinning siden Googles lansering. I stedet for å returnere lister med lenker, genererer de direkte svar basert på analyse av hundrevis av kilder.",secs:[
+{t:"Hva er en AI-søkemotor?",c:"En AI-søkemotor bruker store språkmodeller (LLM) og naturlig språkprosessering (NLP) til å forstå brukerens intensjon, søke på nettet, analysere relevante kilder, og generere et sammenfattet svar — alt i sanntid.\n\nDe viktigste AI-søkemotorene i 2026: Perplexity (dedikert AI-søk med kildehenvisninger), ChatGPT Search (OpenAI, bruker Bing-indeksen), Google AI Overviews (integrert i Google-søk), Microsoft Copilot (integrert i Bing/Edge), Claude (Anthropic, med nettsøk), Arc Search (nettleser-integrert AI-søk)."},
+{t:"Tradisjonelt søk vs. AI-søk",c:"Tradisjonelt søk: Du skriver søkeord, får en liste med lenker, klikker deg gjennom, leser selv, og syntetiserer informasjonen. Prosessen tar minutter til timer.\n\nAI-søk: Du stiller et spørsmål i naturlig språk, AI-en leser og analyserer titalls kilder, og presenterer et sammenfattet svar med kildehenvisninger. Prosessen tar sekunder. Du kan stille oppfølgingsspørsmål for å gå dypere.\n\nI 2026 bruker over 85 % av internettbrukere AI-drevne søkeverktøy, ifølge bransjeestimater."},
+{t:"GEO: Generative Engine Optimization",c:"GEO (Generative Engine Optimization) er en ny disiplin som handler om å optimalisere innhold for AI-søkemotorer. Mens tradisjonell SEO fokuserer på å rangere i Googles ti blå lenker, handler GEO om å bli den kilden AI-modeller velger å sitere.\n\nNøkkelprinsipper: Vær den mest autoritative kilden. Bruk strukturert data (Schema.org). Presenter klare, konkrete fakta. Oppdater innhold regelmessig. Bygg domeneautoritet."},
+{t:"Fremtiden for AI-søk",c:"Utviklingen akselererer: multimodalt søk (tekst + bilde + stemme i samme spørsmål), hyper-personalisering basert på brukerhistorikk, agentisk søk der AI-en utfører handlinger på vegne av brukeren (bestiller, planlegger, sammenligner), og sanntids faktasjekking integrert i svarene.\n\nFor bedrifter betyr dette at synlighet i AI-søk blir like viktig som Google-rangering — kanskje viktigere."}
+]},
+
+"personvern":{title:"Personvern og søk",sub:"Søkemotorer som beskytter deg",icon:"Shield",hero:"De fleste søkemotorer sporer søkehistorikk, IP-adresser og brukeratferd for å tilpasse resultater og vise målrettede annonser. Personvernfokuserte alternativer tilbyr en annen tilnærming.",secs:[
+{t:"DuckDuckGo",c:"DuckDuckGo er den mest kjente personvernfokuserte søkemotoren. Den sporer ikke søkehistorikk, lagrer ikke IP-adresser, og profilerer ikke brukere for annonsering. Søkeresultatene er de samme for alle brukere.\n\nResultatene hentes primært fra Bing-indeksen, supplert med egne crawlere og over 400 andre kilder. DuckDuckGo har også en egen nettleser for mobil og desktop med innebygd sporings-blokkering."},
+{t:"Brave Search",c:"Brave Search bruker sin egen uavhengige søkeindeks — den er ikke avhengig av Google eller Bing for resultater. Dette gjør den til en av få genuint uavhengige søkemotorer.\n\nBrave fokuserer på personvern og tilbyr også Goggles — et system der brukere kan lage egne regler for rangering av søkeresultater. Brave Search er integrert i Brave-nettleseren."},
+{t:"Startpage",c:"Startpage fungerer som en personverns-proxy for Google: den sender søket ditt til Google gjennom sine egne servere, slik at Google aldri ser hvem som søkte. Du får Google-kvalitets resultater uten Googles sporing.\n\nStartpage lagrer verken IP-adresser, søkehistorikk eller personlig data. Den tilbyr også «Anonymous View» som lar deg besøke nettsider fra søkeresultatene uten å avsløre identiteten din."},
+{t:"Ecosia",c:"Ecosia er en miljøvennlig søkemotor som donerer overskuddet til treplanting. Den bruker Bing-indeksen for resultater, men deler noe data med Microsoft for annonsering.\n\nEcosia kompenserer ved å bruke fornybar energi for serverne sine og publisere månedlige finansrapporter. Over 200 millioner trær er plantet gjennom Ecosia-søk."},
+{t:"Hva spores av tradisjonelle søkemotorer?",c:"Google og Bing sporer: søkehistorikk, IP-adresse og omtrentlig lokasjon, enhetstype og nettleser, klikk på søkeresultater, tid brukt på resultatsider, og kobler dette til din Google-/Microsoft-konto.\n\nDenne dataen brukes til å personalisere søkeresultater og vise målrettede annonser. For brukere som er bekymret for personvern, tilbyr personvernfokuserte søkemotorer et reelt alternativ — men med noe lavere søkekvalitet."}
+]},
+
+"algoritmer":{title:"Søkemotoralgoritmer",sub:"Hvordan rangering fungerer",icon:"Cpu",hero:"En søkemotoralgoritme er settet med regler og beregninger som bestemmer hvilke nettsider som vises — og i hvilken rekkefølge — når en bruker søker etter noe.",secs:[
+{t:"PageRank",c:"PageRank var Googles opprinnelige gjennombrudd, oppkalt etter medgrunnlegger Larry Page. Konseptet er enkelt: en lenke fra side A til side B er en «stemme» for side B. Jo flere og jo mer autoritative stemmer en side har, desto høyere rangeres den.\n\nPageRank revolusjonerte søk fordi det brukte nettets egen struktur som kvalitetssignal, i stedet for å bare matche søkeord mot sideinnhold."},
+{t:"Moderne rangeringsfaktorer",c:"Googles algoritme bruker hundrevis av faktorer. De viktigste kategoriene: Innhold (relevans, kvalitet, dybde, E-E-A-T), Lenker (antall, kvalitet, relevans), Brukeropplevelse (hastighet, mobilvennlighet, sikkerhet), Brukeratferd (CTR, pogo-sticking, dwell time).\n\nRankBrain (2015) og BERT (2019) var milepæler i Googles bruk av maskinlæring for å forstå søkeintensjon — ikke bare matche ord, men forstå mening."},
+{t:"Core updates",c:"Google gjennomfører 3-4 core updates per år som kan medføre betydelige rangeringsendringer. Disse oppdateringene justerer vektingen av rangeringsfaktorer og forbedrer Googles evne til å identifisere kvalitetsinnhold.\n\nAndre viktige oppdateringer: Helpful Content Update (straffer innhold skrevet primært for søkemotorer, ikke brukere), Spam Update (identifiserer manipulativt innhold), Reviews Update (kvalitetskrav til anmeldelsesinnhold)."},
+{t:"Bings algoritme",c:"Bing bruker en annen algoritmesammensetning enn Google. Bing legger tradisjonelt mer vekt på: eksakte søkeordtreff i titler og URL, sosiale signaler fra Facebook og Twitter, multimediaeinnhold (bilder, videoer), og domenetillit basert på alder og historikk.\n\nMed Copilot-integrasjonen bruker Bing nå også generativ AI for å rangere og presentere resultater for visse søk."}
+]},
+
+"hvordan-sok-fungerer":{title:"Hvordan søk fungerer",sub:"Crawling, indeksering og rangering",icon:"Layers",hero:"Søkemotorer fungerer i tre steg: de oppdager innhold (crawling), organiserer det (indeksering), og bestemmer hvilke resultater som er mest relevante for et gitt søk (rangering).",secs:[
+{t:"Crawling",c:"Crawling er prosessen der søkemotorer sender ut roboter (crawlere eller spiders) som følger lenker fra side til side og laster ned innholdet. Googles crawler heter Googlebot.\n\nCrawleren starter fra kjente sider og følger alle lenker den finner. Den registrerer sidens innhold, metainformasjon, lenker, bilder og strukturert data. For store nettsteder tildeler Google et crawl-budsjett — antall sider den er villig til å crawle per besøk."},
+{t:"Indeksering",c:"Etter crawling analyseres og lagres innholdet i søkemotorens indeks — en enorm database over alt innhold på nettet. Googles indeks inneholder hundrevis av milliarder sider.\n\nUnder indeksering analyserer Google: sidens tekstinnhold og emne, metatagger (tittel, description), bilder og multimedia, strukturert data (Schema.org), intern og ekstern lenkestruktur, og tekniske egenskaper (hastighet, mobilvennlighet)."},
+{t:"Rangering",c:"Når en bruker søker, henter algoritmen relevante sider fra indeksen og rangerer dem basert på hundrevis av faktorer. Dette skjer på millisekunder.\n\nProsessen: 1) Forstå søket (intensjon, kontekst, lokasjon). 2) Hente kandidatsider fra indeksen. 3) Score hver side basert på rangeringsfaktorer. 4) Filtrere spam og duplikater. 5) Presentere resultatet med eventuelle rich snippets, featured snippets eller AI Overviews."},
+{t:"Søkeresultatsiden (SERP)",c:"SERP (Search Engine Results Page) har utviklet seg dramatisk. En moderne Google-SERP kan inneholde: AI Overview (AI-generert svar), Featured Snippet (fremhevet svar), Organiske resultater (tradisjonelle blå lenker), Local Pack (lokale resultater med kart), Knowledge Panel (faktaboks), People Also Ask (relaterte spørsmål), Bilder, Videoer, Nyheter, Shopping-resultater.\n\nFor nettsideeiere betyr dette at posisjon 1 i organiske resultater kan bety posisjon 5-6 visuelt på siden, etter AI Overview, annonser og featured snippets."}
+]},
+
+"sok-historie":{title:"Søkemotorenes historie",sub:"Fra Archie til AI-søk",icon:"Clock",hero:"Historien om søkemotorer er historien om hvordan menneskeheten har organisert og tilgjengeliggjort verdens informasjon — fra de første primitive indekseringsverktøyene til dagens AI-drevne svargenereringsmotorer.",secs:[
+{t:"Begynnelsen (1990-1997)",c:"1990: Archie — verdens første søkemotor, indekserte FTP-filer. 1993: Aliweb og W3Catalog — tidlige forsøk på web-indeksering. 1994: WebCrawler — første fullstendig søkbare web-indeks. Yahoo! lanseres som manuelt kuratert katalog. Lycos og Infoseek lanseres. 1995: AltaVista — den første virkelig kraftige søkemotoren med evne til å indeksere store deler av nettet. 1996: Ask Jeeves lanseres med spørsmål-og-svar-format. 1997: Google.com registreres 15. september."},
+{t:"Google-epoken (1998-2015)",c:"1998: Google lanseres offisielt med PageRank-algoritmen. 2000: Google AdWords lanseres (senere Google Ads). 2003: Google AdSense. 2004: Gmail og Google Scholar. 2005: Google Maps og Google Analytics. 2009: Bing lanseres av Microsoft. 2011: Google Panda (kvalitetsoppdatering). 2012: Google Penguin (lenke-spam). Knowledge Graph lanseres. 2015: RankBrain — Googles første bruk av maskinlæring i rangeringsalgoritmen."},
+{t:"AI-revolusjonen (2016-i dag)",c:"2019: BERT — Google forstår nå kontekst og mening i søk. 2022: ChatGPT lanseres og endrer alt. 2023: Bing integrerer GPT-4 (Copilot). Google lanserer Bard (senere Gemini). Perplexity vokser raskt. 2024: Google lanserer AI Overviews. ChatGPT får browsing-funksjon. SearchGPT annonseres. 2025-2026: AI-søk blir mainstream. Over 85 % av brukere foretrekker AI-drevne søkeverktøy. GEO (Generative Engine Optimization) blir en etablert disiplin.\n\nHver epoke har blitt definert av et teknologisk gjennombrudd: fulltext-indeksering, lenkeanalyse, maskinlæring, og nå generativ AI."},
+{t:"Skandinaviske søkemotorer",c:"Norden hadde en gang egne søkemotorer: Sesam.no (norsk, nedlagt), Kvasir.no (norsk, eiet av Schibsted), AlltheWeb.com (norsk, utviklet av FAST Search — senere kjøpt av Microsoft og integrert i Bing), Sol.no (norsk portal med søk).\n\nI dag er alle disse enten nedlagt eller marginalisert. Google dominerer fullstendig i Skandinavia. Den norske søkemotorhistorien er dog verdt å huske — AlltheWeb/FAST var på et tidspunkt verdens største søkeindeks."}
+]},
+
+"markedsandeler":{title:"Søkemotormarkedet",sub:"Markedsandeler og trender",icon:"Chart",hero:"Google dominerer det globale søkemotormarkedet med over 90 % andel. Men AI-drevne alternativer vokser raskt og utfordrer for første gang på to tiår Googles hegemonisk posisjon.",secs:[
+{t:"Globale markedsandeler 2026",c:"Google: ca. 89-91 % (synkende). Bing: ca. 3-4 %. Yahoo: ca. 1-2 %. Yandex: ca. 2-3 % (primært Russland). Baidu: ca. 1 % globalt (dominerer Kina). DuckDuckGo: ca. 0,5-1 %. Brave, Ecosia, Startpage: under 0,5 % hver.\n\nDisse tallene inkluderer ikke AI-søkemotorer som Perplexity og ChatGPT Search, som opererer utenfor tradisjonell søkemotormåling men har titalls millioner daglige brukere."},
+{t:"Norske søketrender",c:"I Norge har Google over 93 % markedsandel for tradisjonelt søk. Bing har ca. 3-4 %, primært fra Edge-brukere og Windows-enheter. DuckDuckGo har en liten men voksende brukergruppe.\n\nMen bildet endres raskt: stadig flere nordmenn bruker ChatGPT, Perplexity og andre AI-verktøy for informasjonssøk. Denne trafikken registreres ikke i tradisjonelle markedsandelsstatistikker."},
+{t:"Trusselen mot Google",c:"For første gang siden etableringen av Googles monopol, står selskapet overfor reelle trusler: AI-søkemotorer som Perplexity og ChatGPT tar brukere som søker komplekse, research-tunge spørsmål. Antitrust-dommer i USA kan tvinge Google til å endre forretningsmodell. EUs Digital Markets Act stiller nye krav. Apples Safari-avtale (verdt milliarder for Google) kan bli ugyldiggjort.\n\nGoogles svar er AI Overviews og Gemini-integrasjon, men det gjenstår å se om dette er nok til å beholde brukerne."}
+]},
+
+"ordliste":{title:"Søkemotor-ordliste",sub:"Alle begreper forklart",icon:"Book",hero:"En komplett ordliste over de viktigste begrepene innen søkemotorer og søketeknologi.",secs:[
+{t:"A-C",c:"AI Overviews: Googles AI-genererte svarblokk i søkeresultater. Algoritme: Settet med regler en søkemotor bruker for rangering. AltaVista: Tidlig søkemotor (1995-2013). Archie: Verdens første søkemotor (1990). Backlink: Lenke fra et annet nettsted til ditt. Bing: Microsofts søkemotor. Boolean-søk: Bruk av AND, OR, NOT for presis søking. Cache: Lagret versjon av en nettside. Copilot: Microsofts AI-assistent i Bing. Core Update: Googles store algoritme-oppdateringer. Crawler: Robot som indekserer nettsider. CTR: Klikkrate fra søkeresultater."},
+{t:"D-I",c:"Deep Web: Innhold som ikke er indeksert av søkemotorer. DuckDuckGo: Personvernfokusert søkemotor. Ecosia: Miljøvennlig søkemotor. Featured Snippet: Fremhevet svar i Google. GEO: Generative Engine Optimization. Gemini: Googles AI-modell. Googlebot: Googles crawler. Google AI Overviews: AI-svar i Google-søk. Indeks: Database over alle indekserte sider. Indeksering: Prosessen der søkemotorer lagrer sideinnhold."},
+{t:"K-P",c:"Knowledge Graph: Googles kunnskapsdatabase. Knowledge Panel: Faktaboks i søkeresultater. LLM: Large Language Model. Local Pack: Lokale resultater med kart. Meta Description: Beskrivelse i søkeresultater. Noindex: Instruks om å ikke indeksere en side. Organisk søk: Ubetalte søkeresultater. PageRank: Googles opprinnelige lenkealgoritme. Perplexity: AI-søkemotor med kildehenvisninger. PPC: Pay-Per-Click (betalt søk)."},
+{t:"R-Å",c:"RankBrain: Googles maskinlærings-algoritme. Robots.txt: Fil som instruerer crawlere. Schema.org: Strukturert data-vokabular. SearchGPT: OpenAIs søketjeneste. SEO: Søkemotoroptimalisering. SERP: Search Engine Results Page. Sitemap: XML-oversikt over alle sider. Søkeintensjon: Formålet bak et søk. Webcrawler: Tidlig søkemotor (1994). XML-sitemap: Maskinlesbar sideoversikt. Zero-click: Søk besvart uten å klikke inn på et nettsted."}
+]}
+};
+
+const NAV=[
+{id:"hjem",label:"Hjem"},
+{id:"motorer",label:"Søkemotorer",ch:[{id:"google",l:"Google"},{id:"bing",l:"Bing & Copilot"},{id:"perplexity",l:"Perplexity"},{id:"chatgpt-search",l:"ChatGPT Search"},{id:"ai-sokemotorer",l:"AI-søkemotorer"},{id:"personvern",l:"Personvern & søk"}]},
+{id:"kunnskap",label:"Kunnskap",ch:[{id:"hvordan-sok-fungerer",l:"Hvordan søk fungerer"},{id:"algoritmer",l:"Algoritmer"},{id:"sok-historie",l:"Søkemotorhistorie"},{id:"markedsandeler",l:"Markedsandeler"},{id:"ordliste",l:"Ordliste"}]},
+{id:"tilbake",label:"seobyrå.com"}
+];
+
+function Navbar(){const{page,go}=useContext(Ctx);const[sc,setSc]=useState(false);useEffect(()=>{const h=()=>setSc(window.scrollY>40);window.addEventListener("scroll",h,{passive:true});return()=>window.removeEventListener("scroll",h)},[]);
+return e("nav",{className:"nav"+(sc?" scrolled":"")},e("div",{className:"nav-inner"},
+  e("button",{className:"nav-logo",onClick:()=>go("hjem")},
+    e("svg",{width:28,height:28,viewBox:"0 0 32 32",fill:"none"},e("rect",{width:32,height:32,rx:6,fill:"#0ea5e9"}),e("circle",{cx:14,cy:14,r:6,fill:"none",stroke:"#fff",strokeWidth:2.2}),e("line",{x1:18.5,y1:18.5,x2:24,y2:24,stroke:"#fff",strokeWidth:2.2,strokeLinecap:"round"})),
+    e("span",null,"SØKEMOTOR",e("small",null,".com"))),
+  e("div",{className:"nav-links"},
+    NAV.map(item=>e("div",{key:item.id,className:"nav-item"},
+      e("button",{className:"nav-btn"+(page===item.id?" active":""),onClick:()=>!item.ch&&(item.id==="tilbake"?null:go(item.id))},item.label,item.ch&&e(Ic.ChevDown,{s:12})),
+      item.ch&&e("div",{className:"nav-dropdown"},item.ch.map(ch=>
+        e("button",{key:ch.id,className:"nav-drop-btn"+(page===ch.id?" active":""),onClick:()=>go(ch.id)},
+          P[ch.id]&&P[ch.id].icon&&Ic[P[ch.id].icon]?e(Ic[P[ch.id].icon],{s:16}):null,ch.l)))
+    ))
+  )
+))}
+
+function Home(){const{go}=useContext(Ctx);
+const engines=[
+  {id:"google",icon:"Globe",t:"Google",d:"Verdens dominerende søkemotor med 90%+ markedsandel og AI Overviews",tag:"93% i Norge"},
+  {id:"bing",icon:"Cpu",t:"Bing & Copilot",d:"Microsofts AI-drevne søkemotor med GPT-4-integrasjon",tag:"ChatGPT-motor"},
+  {id:"perplexity",icon:"Robot",t:"Perplexity",d:"AI-native søkemotor med sanntids nettsøk og kildehenvisninger",tag:"9 mrd $ verdi"},
+  {id:"chatgpt-search",icon:"Robot",t:"ChatGPT Search",d:"OpenAIs søkeopplevelse med 200M+ ukentlige brukere",tag:"200M brukere"},
+  {id:"ai-sokemotorer",icon:"Robot",t:"AI-søkemotorer",d:"Komplett oversikt over alle AI-drevne søkealternativer",tag:"Ny æra"},
+  {id:"personvern",icon:"Shield",t:"Personvern & søk",d:"DuckDuckGo, Brave Search, Startpage og Ecosia",tag:"Privat søk"},
+];
+const knowledge=[
+  {id:"hvordan-sok-fungerer",icon:"Layers",t:"Hvordan søk fungerer",d:"Crawling, indeksering og rangering forklart"},
+  {id:"algoritmer",icon:"Cpu",t:"Søkemotoralgoritmer",d:"PageRank, RankBrain, BERT og moderne rangering"},
+  {id:"sok-historie",icon:"Clock",t:"Søkemotorhistorie",d:"Fra Archie (1990) til AI-søk (2026)"},
+  {id:"markedsandeler",icon:"Chart",t:"Markedsandeler",d:"Globale og norske søketrender"},
+];
+
+return e("div",null,
+  e("header",{style:{minHeight:"100vh",display:"flex",alignItems:"center",position:"relative",overflow:"hidden",padding:"120px clamp(20px,4vw,48px) 80px"}},
+    e("div",{style:{position:"absolute",top:"-10%",right:"-15%",width:"60vw",height:"60vw",background:"radial-gradient(circle,rgba(14,165,233,.06) 0%,transparent 60%)",pointerEvents:"none"}}),
+    e("div",{style:{position:"absolute",bottom:"5%",left:"-10%",width:"40vw",height:"40vw",background:"radial-gradient(circle,rgba(56,189,248,.03) 0%,transparent 60%)",pointerEvents:"none"}}),
+    e("div",{style:{position:"absolute",inset:0,background:"linear-gradient(180deg,transparent 60%,#060a12)",pointerEvents:"none"}}),
+    e("div",{className:"container",style:{position:"relative",zIndex:1}},
+      e(Reveal,null,e("div",{style:{display:"inline-flex",alignItems:"center",gap:8,padding:"7px 18px",border:"1px solid rgba(14,165,233,.25)",borderRadius:100,marginBottom:40,fontSize:"12.5px",fontWeight:500,color:"var(--accent2)",letterSpacing:".04em"}},
+        e("span",{style:{width:6,height:6,background:"var(--accent)",borderRadius:"50%",animation:"pulse 2.5s infinite"}}),
+        "Norges mest komplette kunnskapsbase om søkemotorer")),
+      e(Reveal,{delay:.08},e("h1",{className:"heading",style:{fontSize:"clamp(2.8rem,6.5vw,5.8rem)",maxWidth:850}},
+        "Forstå ",e("em",{style:{color:"var(--accent2)"}},"søkemotorene"),e("br"),
+        "som former vår",e("br"),
+        e("span",{style:{fontWeight:600}},"digitale hverdag"))),
+      e(Reveal,{delay:.16},e("p",{style:{fontSize:"clamp(15px,1.6vw,18px)",lineHeight:1.7,color:"rgba(255,255,255,.45)",maxWidth:520,marginTop:28}},
+        "Fra Googles algoritmer til AI-drevne søkemotorer som Perplexity og ChatGPT Search. Alt du trenger å vite om hvordan søk fungerer — og hvordan det endrer seg.")),
+      e(Reveal,{delay:.24},e("div",{style:{display:"flex",gap:14,marginTop:44,flexWrap:"wrap"}},
+        e("button",{className:"btn-primary",onClick:()=>go("google")},"Utforsk søkemotorene ",e(Ic.Arrow,{s:16})),
+        e("button",{className:"btn-outline",onClick:()=>go("ai-sokemotorer")},"AI-søk: den nye æraen"))),
+      e(Reveal,{delay:.35},e("div",{className:"hero-grid",style:{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:0,marginTop:72,borderTop:"1px solid rgba(255,255,255,.06)",paddingTop:36}},
+        [["8,5 mrd","Google-søk per dag"],["93%","Google i Norge"],["200M+","ChatGPT-brukere/uke"],["85%","foretrekker AI-søk"]].map(([v,l],i)=>
+          e("div",{key:l,style:{borderLeft:i>0?"1px solid rgba(255,255,255,.06)":"none",paddingLeft:i>0?24:0}},
+            e("div",{style:{fontSize:"clamp(26px,3.5vw,40px)",fontWeight:700,letterSpacing:"-.03em",fontFamily:"var(--font-display)"}},v),
+            e("div",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.3)",marginTop:4}},l)))))
+    )),
+
+  e("section",{className:"section"},e("div",{className:"container"},
+    e(Reveal,null,e("span",{className:"label"},"Søkemotorer"),e("h2",{className:"heading",style:{fontSize:"clamp(1.8rem,3.5vw,2.8rem)",marginTop:12,marginBottom:56}},"Alle søkemotorer ",e("em",null,"forklart"))),
+    e("div",{className:"cards-grid",style:{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:12}},
+      engines.map((s,i)=>e(Reveal,{key:s.id,delay:i*.06},
+        e("button",{className:"card",onClick:()=>go(s.id)},
+          e("div",{style:{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:16}},
+            e("div",{style:{color:"var(--accent2)"}},e(Ic[s.icon],{s:26})),
+            e("span",{style:{fontSize:11,fontWeight:600,padding:"4px 10px",background:"rgba(14,165,233,.08)",color:"var(--accent2)",borderRadius:100,letterSpacing:".02em"}},s.tag)),
+          e("h3",{style:{fontSize:18,fontWeight:600,marginBottom:8,letterSpacing:"-.01em"}},s.t),
+          e("p",{style:{fontSize:13.5,lineHeight:1.6,color:"rgba(255,255,255,.4)"}},s.d),
+          e("div",{style:{display:"flex",alignItems:"center",gap:6,marginTop:16,fontSize:13,fontWeight:500,color:"var(--accent2)"}},"Les mer ",e(Ic.Arrow,{s:14,c:"var(--accent2)"}))))))
+  )),
+
+  e("section",{className:"section",style:{borderTop:"1px solid rgba(255,255,255,.04)"}},e("div",{className:"container"},
+    e(Reveal,null,e("span",{className:"label"},"Kunnskap"),e("h2",{className:"heading",style:{fontSize:"clamp(1.8rem,3.5vw,2.8rem)",marginTop:12,marginBottom:56}},"Forstå hvordan ",e("em",null,"søk fungerer"))),
+    e("div",{className:"cards-grid",style:{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:12}},
+      knowledge.map((k,i)=>e(Reveal,{key:k.id,delay:i*.06},
+        e("button",{className:"card",onClick:()=>go(k.id)},
+          e("div",{style:{color:"var(--accent2)",marginBottom:14}},e(Ic[k.icon],{s:24})),
+          e("h3",{style:{fontSize:16,fontWeight:600,marginBottom:6}},k.t),
+          e("p",{style:{fontSize:13,lineHeight:1.55,color:"rgba(255,255,255,.4)"}},k.d)))))
+  )),
+
+  e("section",{style:{padding:"80px clamp(20px,4vw,48px)",borderTop:"1px solid rgba(14,165,233,.06)",background:"linear-gradient(180deg,rgba(14,165,233,.02) 0%,transparent 100%)"}},
+    e("div",{style:{maxWidth:700,margin:"0 auto",textAlign:"center"}},
+      e(Reveal,null,
+        e("span",{className:"label"},"Økosystem"),
+        e("h2",{className:"heading",style:{fontSize:"clamp(1.8rem,3.5vw,2.4rem)",marginTop:12,marginBottom:16}},"En del av ",e("em",{style:{color:"var(--accent2)"}},"seobyrå.com")),
+        e("p",{style:{fontSize:15,color:"rgba(255,255,255,.4)",lineHeight:1.7,marginBottom:28}},"Søkemotor.com er en kunnskapsportal i nettverket til Seobyrå.com — Norges ledende SEO- og AEO-byrå. Sammen med seoai.no, ai-seo.no, organisksynlighet.no og flere, bygger vi Norges mest omfattende ressurs innen søk og digital synlighet."),
+        e("div",{style:{display:"flex",gap:12,justifyContent:"center",flexWrap:"wrap"}},
+          ["seoai.no","ai-seo.no","organisksynlighet.no","organisksøk.no","organisktrafikk.no","ai-søk.no","søkeoptimalisering.no"].map(d=>
+            e("span",{key:d,style:{fontSize:12.5,padding:"6px 14px",background:"rgba(14,165,233,.06)",border:"1px solid rgba(14,165,233,.1)",borderRadius:100,color:"var(--accent2)"}},d))))))
+);}
+
+function ContentPage({pid}){const{go}=useContext(Ctx);const pg=P[pid];if(!pg)return null;const I=Ic[pg.icon];
+const allPages=Object.keys(P).filter(k=>k!==pid);const related=allPages.slice(0,3);
+return e("div",null,
+  e("header",{style:{padding:"140px clamp(20px,4vw,48px) 60px",position:"relative",overflow:"hidden"}},
+    e("div",{style:{position:"absolute",top:0,right:"-10%",width:"40vw",height:"40vw",background:"radial-gradient(circle,rgba(14,165,233,.03) 0%,transparent 65%)",pointerEvents:"none"}}),
+    e("div",{className:"container-sm",style:{position:"relative",zIndex:1}},
+      e(Reveal,null,e("button",{style:{display:"flex",alignItems:"center",gap:6,background:"none",border:"none",color:"rgba(255,255,255,.35)",fontSize:13,cursor:"pointer",fontFamily:"inherit",marginBottom:32},onClick:()=>go("hjem")},
+        e("span",{style:{transform:"rotate(180deg)",display:"inline-flex"}},e(Ic.Arrow,{s:14}))," Tilbake")),
+      e(Reveal,{delay:.05},e("div",{style:{display:"flex",alignItems:"center",gap:14,marginBottom:20}},I&&e("div",{style:{color:"var(--accent2)"}},e(I,{s:32})),e("span",{className:"label"},pg.sub))),
+      e(Reveal,{delay:.1},e("h1",{className:"heading",style:{fontSize:"clamp(2.2rem,5vw,3.6rem)"}},pg.title)),
+      e(Reveal,{delay:.16},e("p",{style:{fontSize:"16.5px",lineHeight:1.75,color:"rgba(255,255,255,.5)",marginTop:24,maxWidth:700}},pg.hero)))),
+  pg.secs.length>3&&e("div",{style:{padding:"0 clamp(20px,4vw,48px)",marginBottom:48}},e("div",{className:"container-sm"},
+    e("div",{className:"toc"},
+      e("div",{style:{fontSize:12,fontWeight:600,color:"rgba(255,255,255,.3)",letterSpacing:".08em",textTransform:"uppercase",marginBottom:14}},"Innhold"),
+      e("div",{style:{display:"grid",gridTemplateColumns:pg.secs.length>5?"1fr 1fr":"1fr",gap:"6px 24px"}},
+        pg.secs.map((s,i)=>e("div",{key:i,style:{fontSize:14,color:"rgba(255,255,255,.5)",lineHeight:1.6,padding:"3px 0"}},
+          e("span",{style:{color:"rgba(14,165,233,.5)",marginRight:8,fontSize:12,fontWeight:600}},String(i+1).padStart(2,"0")),s.t)))))),
+  e("div",{style:{padding:"0 clamp(20px,4vw,48px) 80px"}},e("div",{className:"container-sm"},
+    pg.secs.map((s,i)=>e(Reveal,{key:i,delay:.04},
+      e("article",{className:"content-section"},
+        e("div",{style:{display:"flex",alignItems:"baseline",gap:14,marginBottom:16}},
+          e("span",{style:{fontSize:11,fontWeight:700,color:"rgba(14,165,233,.4)",letterSpacing:".06em"}},String(i+1).padStart(2,"0")),
+          e("h2",null,s.t)),
+        s.c.split("\n\n").map((p,j)=>e("p",{key:j},p))))))),
+  e("div",{style:{padding:"60px clamp(20px,4vw,48px) 80px",borderTop:"1px solid rgba(255,255,255,.04)"}},e("div",{className:"container"},
+    e(Reveal,null,e("h3",{className:"label",style:{marginBottom:28}},"Les videre")),
+    e("div",{className:"cards-grid",style:{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:14}},
+      related.map((rid,i)=>{const rp=P[rid];if(!rp)return null;const RI=Ic[rp.icon];
+        return e(Reveal,{key:rid,delay:i*.06},e("button",{className:"card",onClick:()=>go(rid)},
+          e("div",{style:{color:"var(--accent2)",marginBottom:12}},RI&&e(RI,{s:22})),
+          e("h4",{style:{fontSize:16,fontWeight:600,marginBottom:6}},rp.title),
+          e("p",{style:{fontSize:13,color:"rgba(255,255,255,.35)",lineHeight:1.5}},rp.sub)))})))));}
+
+function Footer(){const{go}=useContext(Ctx);
+return e("footer",{className:"footer"},e("div",{className:"container"},
+  e("div",{className:"footer-grid"},
+    e("div",null,
+      e("div",{style:{display:"flex",alignItems:"center",gap:8,marginBottom:14}},
+        e("svg",{width:24,height:24,viewBox:"0 0 32 32",fill:"none"},e("rect",{width:32,height:32,rx:6,fill:"#0ea5e9"}),e("circle",{cx:14,cy:14,r:6,fill:"none",stroke:"#fff",strokeWidth:2}),e("line",{x1:18.5,y1:18.5,x2:24,y2:24,stroke:"#fff",strokeWidth:2,strokeLinecap:"round"})),
+        e("span",{style:{fontSize:16,fontWeight:700,fontFamily:"var(--font-display)"}},"SØKEMOTOR",e("span",{style:{fontWeight:400,color:"rgba(255,255,255,.3)",fontSize:12}},".com"))),
+      e("p",{style:{fontSize:"13.5px",color:"rgba(255,255,255,.3)",lineHeight:1.65,maxWidth:260}},"Norges mest komplette kunnskapsbase om søkemotorer. En del av nettverket til Seobyrå.com.")),
+    e("div",null,e("div",{className:"footer-heading"},"Søkemotorer"),
+      [{id:"google",l:"Google"},{id:"bing",l:"Bing & Copilot"},{id:"perplexity",l:"Perplexity"},{id:"chatgpt-search",l:"ChatGPT Search"},{id:"ai-sokemotorer",l:"AI-søkemotorer"},{id:"personvern",l:"Personvern & søk"}].map(i=>e("button",{key:i.id,className:"footer-link",onClick:()=>go(i.id)},i.l))),
+    e("div",null,e("div",{className:"footer-heading"},"Kunnskap"),
+      [{id:"hvordan-sok-fungerer",l:"Hvordan søk fungerer"},{id:"algoritmer",l:"Algoritmer"},{id:"sok-historie",l:"Søkemotorhistorie"},{id:"markedsandeler",l:"Markedsandeler"},{id:"ordliste",l:"Ordliste"}].map(i=>e("button",{key:i.id,className:"footer-link",onClick:()=>go(i.id)},i.l))),
+    e("div",null,e("div",{className:"footer-heading"},"Nettverk"),
+      ["seobyrå.com","seoai.no","ai-seo.no","organisksynlighet.no","søkeoptimalisering.no"].map(d=>e("span",{key:d,className:"footer-link",style:{cursor:"default"}},d)))),
+  e("div",{style:{borderTop:"1px solid rgba(255,255,255,.04)",paddingTop:20,display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:12}},
+    e("span",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.18)"}},"© 2026 Søkemotor.com — Alle rettigheter forbeholdt."),
+    e("span",{style:{fontSize:"12.5px",color:"rgba(255,255,255,.14)"}},"En del av ",e("span",{style:{color:"rgba(255,255,255,.3)",fontWeight:600}},"IT-FIRMA")))));}
+
+function App(){const[page,setPage]=useState("hjem");
+const go=useCallback(id=>{setPage(id);window.scrollTo({top:0,behavior:"smooth"})},[]);
+const render=()=>{if(page==="hjem")return e(Home);if(P[page])return e(ContentPage,{pid:page,key:page});return e(Home)};
+return e(Ctx.Provider,{value:{page,go}},e("div",null,e(Navbar),e("main",null,render()),e(Footer)));}
+
+ReactDOM.createRoot(document.getElementById("app")).render(e(App));
+</script>
+</body>
+</html>
