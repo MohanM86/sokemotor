@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--skemotor-54a.com/sitemap.xml
